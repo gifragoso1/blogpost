@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Learn why semantic HTML matters for accessibility, search engine understanding, and maintainable code, with examples of meaningful text, images, and links.">
+  <title>Why Semantic HTML Matters | MyBlog</title>
+</head>
+<body>
+  <header id="home">
+    <p>MyBlog</p>
+    <nav aria-label="Primary navigation">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#post">Blog post</a></li>
+        <li><a href="#about">About MyBlog</a></li>
+        <li><a href="#resources">HTML learning resources</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <article id="post" aria-labelledby="post-title">
+      <header>
+        <h1 id="post-title">Why Semantic HTML Matters</h1>
+        <p><time datetime="2026-05-20">May 20, 2026</time> by Alex Carter</p>
+      </header>
+
+      <p>Semantic HTML is about using the right elements for the meaning of your content. It helps make pages accessible, helps search engines understand their structure, and makes your code easier to maintain.</p>
+
+      <section aria-labelledby="benefits-heading">
+        <h2 id="benefits-heading">Benefits</h2>
+        <p>Using semantic HTML helps you:</p>
+        <ul>
+          <li>Build more accessible websites.</li>
+          <li>Improve search engine understanding.</li>
+          <li>Write cleaner, more maintainable code.</li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="examples-heading">
+        <h2 id="examples-heading">Examples</h2>
+        <p>When you focus on <em>meaning</em>, not appearance, you write clearer content. Use headings to describe the structure of your article and paragraphs to develop each idea.</p>
+        <p><strong>Do not choose heading levels just to change text size.</strong> Use <code>&lt;h2&gt;</code> for a major subsection and <code>&lt;h3&gt;</code> for a subsection within it.</p>
+
+        <figure>
+          <img src="data:image/svg+xml,%3Csvg%20xmlns='<redacted URL>'%20viewBox='0%200%20460%20160'%3E%3Crect%20x='1'%20y='1'%20width='458'%20height='158'%20rx='4'%20fill='white'%20stroke='black'%20stroke-width='2'/%3E%3Ccircle%20cx='360'%20cy='40'%20r='19'%20fill='none'%20stroke='black'%20stroke-width='2'/%3E%3Cpath%20d='M2%20132%20L108%2050%20L207%20124%20M177%20101%20L240%2058%20L340%20129%20M320%20115%20L377%2082%20L458%20141'%20fill='none'%20stroke='black'%20stroke-width='2'/%3E%3C/svg%3E" alt="Line drawing of three overlapping mountain peaks with the sun above the peak on the right." width="240" height="84">
+          <figcaption>Mountains at sunrise.</figcaption>
+        </figure>
+
+        <blockquote>
+          <p>“The best way to learn HTML is by writing it.”</p>
+          <p>— <cite>Sample blog post supplied in the project brief</cite></p>
+        </blockquote>
+
+        <section aria-labelledby="code-heading">
+          <h3 id="code-heading">Code sample</h3>
+          <p>Use the <code>&lt;code&gt;</code> element for inline code, such as <code>&lt;main&gt;</code>. For a code block, place <code>&lt;code&gt;</code> inside <code>&lt;pre&gt;</code> to preserve indentation and line breaks.</p>
+          <p>Here is a code block:</p>
+          <pre><code>&lt;p class="note"&gt;
+  Semantic HTML makes the web better for everyone.
+&lt;/p&gt;</code></pre>
+        </section>
+      </section>
+
+      <section id="resources" aria-labelledby="resources-heading">
+        <h2 id="resources-heading">Learn more</h2>
+        <p>Read the <a href="<redacted URL>">HTML Living Standard</a> to explore HTML elements and their meanings. For practical examples, visit the <a href="<redacted URL>">MDN HTML reference and guides</a>.</p>
+      </section>
+    </article>
+  </main>
+
+  <footer>
+    <section id="about" aria-labelledby="about-heading">
+      <h2 id="about-heading">About MyBlog</h2>
+      <p>MyBlog is a sample blog about building accessible, well-structured websites. This demonstration post uses the author and publication date from the project reference.</p>
+    </section>
+    <p><small>&copy; 2026 MyBlog. All rights reserved.</small></p>
+  </footer>
+</body>
+</html>
